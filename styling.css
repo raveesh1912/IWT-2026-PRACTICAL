@@ -1,0 +1,21 @@
+ body {
+            background-color: pink;
+        }
+
+        h1 {
+            color: red;
+            text-align: center;
+        }
+
+        form {
+            width: 400px;
+            margin: auto;
+        }
+
+        input {
+            margin: 5px;
+        }
+
+        textarea {
+            margin: 5px;
+        }

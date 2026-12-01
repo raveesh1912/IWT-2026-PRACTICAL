@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            background-color: blueviolet;
+            width:150px;
+            height:100px;
+            position:absolute;
+            padding:10px;
+        }
+        .box1{
+            background-color: blue;
+            top:40px;
+            left:60px;
+            z-index: 1;
+        }
+        .box2{
+            background-color: aqua;
+            top:100px;
+            left:100px;
+            z-index: 10;
+        }
+        .box3{
+            background-color: red;
+            top:160px;
+            left:140px;
+            z-index: 2;
+        }
+    </style>
+</head>
+<body> 
+    <div class="box box1">Box 1</div>
+    <div class="box box2">Box 2</div>
+    <div class="box box3">Box 3</div>
+</body>
+</html>

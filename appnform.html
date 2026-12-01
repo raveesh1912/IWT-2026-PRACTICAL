@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Application Form</title>
+</head>
+<link rel="stylesheet" type="text/css" href="styling.css">
+<body>
+
+    <h1>Application Form</h1>
+
+    <form>
+
+        First Name:
+        <input type="text" name="firstname">
+        <br><br>
+
+        Last Name:
+        <input type="text" name="lastname">
+        <br><br>
+
+        Password:
+        <input type="password" name="password">
+        <br><br>
+
+        Comments:
+        <br>
+        <textarea name="comments" rows="6" cols="20"
+                  placeholder="enter comments"></textarea>
+        <br><br>
+
+        Language:
+        <input type="checkbox" name="language" value="hindi"> Hindi
+        <input type="checkbox" name="language" value="english"> English
+        <input type="checkbox" name="language" value="punjabi"> Punjabi
+        <br><br>
+
+        Gender:
+        <input type="radio" name="gender" value="male"> Male
+        <input type="radio" name="gender" value="female"> Female
+        <br><br>
+
+        Select Email:
+        <select name="email">
+            <option value="">--select--</option>
+            <option value="gmail">Gmail</option>
+            <option value="yahoo">Yahoo</option>
+            <option value="outlook">Outlook</option>
+        </select>
+        <br><br>
+
+        Select Region:
+        <input type="text" name="region" placeholder="Choose the right region">
+        <br><br>
+
+        <input type="submit" value="REGISTER">
+        <br><br>
+        <input type="reset" value="RESET">
+        <br><br>
+        <input type="button" value="OK">
+
+    </form>
+
+</body>
+</html>
